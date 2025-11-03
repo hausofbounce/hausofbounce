@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haus of Bounce — aesthetic inflatables</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #fffdfc;
+      --cream: #fff7ef;
+      --peach: #ffd6c2;
+      --lav: #e8d8ff;
+      --mint: #dff7f0;
+      --accent: #ff9b6a; /* primary accent */
+      --muted: #7a6b6b;
+      --card-shadow: 0 10px 30px rgba(66,42,91,0.06);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,var(--bg), #fffaf8 60%);
+      color:#3b2f2f;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.4;
+      padding-bottom:80px;
+    }
+
+    .container{max-width:1100px;margin:0 auto;padding:36px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:16px;background:linear-gradient(135deg,var(--peach),var(--lav));display:flex;align-items:center;justify-content:center;box-shadow:var(--card-shadow)}
+    .logo h1{font-family:'Fredoka One',cursive;margin:0;font-size:18px;color:#5b2b2b}
+    .brand-title{line-height:1}
+    .brand-title .title{font-family:'Fredoka One',cursive;font-size:18px;margin:0}
+    .brand-title .tag{font-size:12px;color:var(--muted);margin-top:2px}
+
+    nav{display:flex;gap:16px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero-card{background:linear-gradient(180deg,var(--cream),#fff);padding:34px;border-radius:22px;box-shadow:var(--card-shadow)}
+    .eyebrow{font-size:13px;color:var(--accent);font-weight:700}
+    .hero h2{font-family:'Fredoka One',cursive;font-size:40px;margin:6px 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta-row{display:flex;gap:12px}
+    .btn{background:var(--accent);border:none;padding:12px 18px;border-radius:12px;color:white;font-weight:700;cursor:pointer;box-shadow:0 8px 20px rgba(255,155,106,0.16)}
+    .btn.ghost{background:transparent;border:2px solid rgba(90,70,70,0.06);color:var(--muted);font-weight:600}
+
+    /* placeholder image */
+    .mockup{background:linear-gradient(135deg,var(--lav),var(--mint));border-radius:22px;padding:18px;display:flex;align-items:center;justify-content:center;box-shadow:var(--card-shadow);min-height:260px}
+    .placeholder{width:100%;height:220px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#fff,#fff6f4);border:4px dashed rgba(80,60,60,0.06);color:var(--muted);font-weight:600}
+
+    /* products */
+    .section{margin-top:34px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+    .card{background:white;border-radius:16px;padding:18px;box-shadow:var(--card-shadow);border:1px solid rgba(20,20,20,0.02)}
+    .product-img{height:140px;border-radius:12px;background:linear-gradient(135deg,var(--peach),var(--lav));display:flex;align-items:center;justify-content:center;color:#6b4b4b;font-weight:700}
+    .product-title{font-weight:700;margin-top:12px}
+    .product-desc{font-size:13px;color:var(--muted);margin-top:8px}
+    .price{margin-top:10px;font-weight:800}
+
+    /* about & contact */
+    .about{display:flex;gap:22px;align-items:center}
+    .about-text{flex:1}
+    .contact-card{width:360px;padding:18px;border-radius:16px;background:linear-gradient(180deg,#fff,#fffaf6);box-shadow:var(--card-shadow);}
+    .field{display:flex;flex-direction:column;margin-bottom:10px}
+    input,select,textarea{padding:10px;border-radius:10px;border:1px solid rgba(90,70,70,0.06);font-size:14px}
+    textarea{min-height:90px}
+
+    footer{margin-top:48px;text-align:center;color:var(--muted);font-size:13px;padding:40px 0}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .mockup{order: -1}
+      .brand-title .title{font-size:16px}
+    }
+
+    /* small micro animations */
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,155,106,0.12);color:var(--accent);font-weight:700}
+    .sparkle{position:relative}
+    .sparkle:after{content:'✨';position:absolute;right:-14px;top:-8px;font-size:14px;-webkit-transform:rotate(-10deg);transform:rotate(-10deg)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"><h1>HoB</h1></div>
+        <div class="brand-title">
+          <p class="title">haus of bounce</p>
+          <p class="tag">pastel inflatables • cape town & somerset west</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#products">packages</a>
+        <a href="#about">about</a>
+        <a href="#contact">book</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <div class="eyebrow pill">kids • parties • fun</div>
+          <h2>inflatable fun, curated in pastel.</h2>
+          <p>haus of bounce brings soft, instagrammable bouncy castles for kids' parties and dreamy events in Cape Town & Somerset West. minimal colours, maximal vibes.</p>
+          <div class="cta-row">
+            <button class="btn">book now</button>
+            <button class="btn ghost">view packages</button>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+            <div style="font-size:13px;color:var(--muted)">from <strong>R900/day</strong></div>
+            <div style="height:36px;border-left:1px solid rgba(20,20,20,0.03);padding-left:12px;font-size:13px;color:var(--muted)">delivery in CT + Somersetwes</div>
+          </div>
+        </div>
+
+        <div class="mockup">
+          <div style="width:100%">
+            <div class="placeholder">image placeholder — product photo here</div>
+            <div style="display:flex;gap:10px;margin-top:12px">
+              <div style="flex:1;background:linear-gradient(135deg,var(--mint),#fff);padding:10px;border-radius:12px;text-align:center">small castle</div>
+              <div style="flex:1;background:linear-gradient(135deg,var(--lav),#fff);padding:10px;border-radius:12px;text-align:center">party add-on</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <h3 style="margin:0 0 14px;font-size:20px">packages</h3>
+        <div class="grid">
+          <div class="card">
+            <div class="product-img">placeholder<br><small>small castle</small></div>
+            <div class="product-title">small pastel jumper</div>
+            <div class="product-desc">perfect for 3–6 year olds. fits small backyards.</div>
+            <div class="price">R900 / day</div>
+          </div>
+
+          <div class="card">
+            <div class="product-img">placeholder<br><small>medium castle</small></div>
+            <div class="product-title">medium cloud castle</div>
+            <div class="product-desc">for bigger groups and open lawns. includes basic cleaning.</div>
+            <div class="price">R1,500 / day</div>
+          </div>
+
+          <div class="card">
+            <div class="product-img">placeholder<br><small>event bouncer</small></div>
+            <div class="product-title">event bounce</div>
+            <div class="product-desc">white/pastel aesthetic option for baby showers or intimate weddings.</div>
+            <div class="price">R2,500 / day</div>
+          </div>
+
+          
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="about">
+          <div class="about-text">
+            <h3 style="margin-top:0">about haus of bounce</h3>
+            <p style="color:var(--muted)">we're a small local rental bringing calm, pastel-friendly inflatables to picnics, parties and events. safety first — all inflatables are cleaned and inspected before every hire. we love creating soft, photo-ready setups that kids enjoy and parents love to photograph.</p>
+            <ul style="color:var(--muted)">
+              <li>age friendly designs (2–12 yrs)</li>
+              <li>insured for public use</li>
+              <li>contactless delivery & setup</li>
+            </ul>
+          </div>
+
+          <aside class="contact-card" id="contact">
+            <h4 style="margin:0 0 8px">book your date</h4>
+            <form onsubmit="event.preventDefault();alert('Thanks — booking request sent! (this is a demo)')">
+              <div class="field">
+                <label for="name" style="font-size:13px;color:var(--muted)">name</label>
+                <input id="name" placeholder="e.g. sarah m" required>
+              </div>
+              <div class="field">
+                <label for="email" style="font-size:13px;color:var(--muted)">email or whatsapp</label>
+                <input id="email" placeholder="e.g. 082 555 1234 or name@email.com" required>
+              </div>
+              <div class="field">
+                <label for="date" style="font-size:13px;color:var(--muted)">event date</label>
+                <input id="date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="package" style="font-size:13px;color:var(--muted)">package</label>
+                <select id="package">
+                  <option>small pastel jumper — R500</option>
+                  <option>medium cloud castle — R900</option>
+                  <option>event bounce — R1,500</option>
+                </select>
+              </div>
+              <div style="display:flex;gap:8px;margin-top:8px">
+                <button class="btn" type="submit">send booking request</button>
+                <button class="btn ghost" type="button" onclick="window.location='#products'">view packages</button>
+              </div>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" style="margin-top:28px">
+        <h3 style="margin:0 0 12px">faq</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div class="card"><strong>how far do you deliver?</strong><p style="color:var(--muted);margin-top:8px">we deliver across Cape Town, Somerset West and surrounding Helderberg suburbs. delivery fees vary.</p></div>
+          <div class="card"><strong>is there adult supervision?</strong><p style="color:var(--muted);margin-top:8px">no — we ask customers to supervise children. we provide safety instructions and an inflatables manual with every hire.</p></div>
+          <div class="card"><strong>do you supply generators?</strong><p style="color:var(--muted);margin-top:8px">we include blower hire for each inflatable. if you need a generator for remote locations, ask for a quote.</p></div>
+          <div class="card"><strong>what about bad weather?</strong><p style="color:var(--muted);margin-top:8px">bookings can be rescheduled for rain days (subject to availability). outdoor hire requires a dry flat surface.</p></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <strong>haus of bounce</strong> —  inflatables • cape town & somerset west</div>
+      <div style="margin-top:8px;color:var(--muted)">follow us @hausofbounce • contact: 066 257 9239</div>
+    </footer>
+  </div>
+
+  <script>
+    // small enhancement: fill date min with today
+    (function(){
+      const date = document.getElementById('date');
+      if(date){
+        const today = new Date().toISOString().split('T')[0];
+        date.setAttribute('min', today);
+      }
+    })();
+  </script>
+</body>
+</html>
